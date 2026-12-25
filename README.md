@@ -2,7 +2,7 @@
 
 A production-ready **Retrieval-Augmented Generation (RAG)** web application that allows users to upload multiple digital or handwritten/scanned PDFs and ask questions—returning grounded answers with exact page-level source citations.
 
-🔗 **Live Demo:** `[Add your Streamlit Community Cloud URL here after deployment]`
+🔗 **Live Demo:** `https://rag-knowledge-assistant-4.streamlit.app/`
 
 ---
 
