@@ -2,7 +2,7 @@
 
 A production-ready **Retrieval-Augmented Generation (RAG)** web application that allows users to upload multiple digital or handwritten/scanned PDFs and ask questions—returning grounded answers with exact page-level source citations.
 
-🔗 **Live Demo:** `https://rag-knowledge-assistant-4.streamlit.app/`
+🔗 **Live Demo:** [Multi-Document RAG Knowledge Assistant](https://rag-knowledge-assistant-4.streamlit.app/)
 
 ---
 
@@ -41,7 +41,7 @@ A production-ready **Retrieval-Augmented Generation (RAG)** web application that
 ## 📁 Project Structure
 
 ```text
-03-RAG-Knowledge-Assistant/
+RAG-Knowledge-Assistant/
 ├── app.py                  # Streamlit web UI & session state management
 ├── src/
 │   ├── pdf_loader.py       # Hybrid PyMuPDF extraction + batched Gemini Vision OCR
@@ -57,8 +57,8 @@ A production-ready **Retrieval-Augmented Generation (RAG)** web application that
 
 ### 1. Clone the Repository
 ```bash
-git clone [https://github.com/](https://github.com/)<your-username>/03-RAG-Knowledge-Assistant.git
-cd 03-RAG-Knowledge-Assistant
+git clone [https://github.com/PATIL-SANTHOSH/RAG-Knowledge-Assistant.git](https://github.com/PATIL-SANTHOSH/RAG-Knowledge-Assistant.git)
+cd RAG-Knowledge-Assistant
 ```
 
 ### 2. Create & Activate a Virtual Environment
